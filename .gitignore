@@ -1,6 +1,7 @@
 /.venv/
 /Graphviz/
 /DT_test/.trae/
+/DT_test/decision_tree_*.pdf
 __pycache__/
 *.py[cod]
 *.csv
@@ -8,5 +9,4 @@ __pycache__/
 *.exe
 /*.doc
 /*.docx
-!/experiment_1_report.docx
 /*.pdf
