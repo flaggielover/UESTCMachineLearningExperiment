@@ -1,0 +1,12 @@
+/.venv/
+/Graphviz/
+/DT_test/.trae/
+__pycache__/
+*.py[cod]
+*.csv
+*.zip
+*.exe
+/*.doc
+/*.docx
+!/experiment_1_report.docx
+/*.pdf
